@@ -77,3 +77,4 @@ public function test_duration_must_be_positive(): void
 
         new Duration(-5);
     }
+}
