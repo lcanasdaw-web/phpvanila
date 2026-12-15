@@ -71,4 +71,9 @@ final class ValueObjectsTest extends TestCase
 
         $this->assertTrue($first->equals($second));
     }
-}
+public function test_duration_must_be_positive(): void
+    {
+        $this->expectException(InvalidArgumentException::class);
+
+        new Duration(-5);
+    }
